@@ -1,0 +1,1 @@
+![criticaidadserver](https://user-images.githubusercontent.com/38987714/48985923-e6284f80-f0d2-11e8-84dc-5b6eae0b58ba.PNG)
